@@ -50,15 +50,19 @@ class StarterContractTests(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 create_engine("tomasulo", Program(), SimulationConfig(**changes))
 
-    def test_unimplemented_cycles_fail_without_fabricating_execution(self):
+    def test_pipeline_stub_fails_without_fabricating_execution(self):
+        engine = create_engine("pipeline", parse_program("ADDI R1,R0,#1"))
+        before = engine.snapshot()
+        with self.assertRaises(NotImplementedError):
+            engine.stepCycle()
+        self.assertEqual(engine.snapshot(), before)
+
+    def test_empty_programs_halt_at_cycle_zero(self):
         for mode in ("tomasulo", "pipeline"):
-            engine = create_engine(mode, parse_program("ADDI R1,R0,#1"))
-            before = engine.snapshot()
-            with self.assertRaises(NotImplementedError):
-                engine.stepCycle()
-            self.assertEqual(engine.snapshot(), before)
             empty = create_engine(mode, Program())
-            self.assertTrue(empty.stepCycle().halted)
+            state = empty.stepCycle()
+            self.assertTrue(state.halted)
+            self.assertEqual(state.cycle, 0)
 
 
 if __name__ == "__main__":
