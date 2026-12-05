@@ -1,0 +1,10 @@
+; Project requirements page 2. Initialize F4/F6 and memory before running.
+ADDI R1, R0, #0
+ADDI R2, R0, #32
+LOOP:
+L.D F0, 0(R1)
+MUL.D F2, F0, F4
+ADD.D F2, F2, F6
+S.D F2, 0(R1)
+ADDI R1, R1, #8
+BNE R1, R2, LOOP

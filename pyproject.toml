@@ -1,0 +1,9 @@
+[project]
+name = "tomasulo-simulator"
+version = "0.1.0"
+description = "CSEN 702 team starter for a cycle-by-cycle Tomasulo simulator"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
