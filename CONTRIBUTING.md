@@ -3,7 +3,7 @@
 1. Assign yourself one of the six task issues; do not take another member's owned task.
 2. Clone/pull the base branch and create `member-N-short-description`.
 3. Read `docs/architecture.md` and the references attached to your issue. Start against the shared models even while collaborators implement their modules.
-4. Keep public interfaces compatible. Discuss changes to shared files with affected owners in the issue; update contracts and tests with any agreed change.
+4. Keep public interfaces compatible. Put implementation in your subsystem under `simulator/` and use absolute imports such as `from simulator.models import SimulationState`. Discuss changes to shared files with affected owners in the issue; update contracts and tests with any agreed change.
 5. Implement your module and meaningful behavioral tests in `tests/test_<module>.py`. Member 5 coordinates integration tests, but does not own all testing work.
 6. Run `python -m unittest discover -s tests -v` and both `--inspect` modes. For GUI changes, launch the app and verify interaction.
 7. Open a PR referencing `Closes #N`, state test results and remaining limitations, and get another member to review it.

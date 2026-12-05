@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `gui/`; coordinate shared launcher changes in `main.py`. The Tkinter starter already opens, loads assembly, selects a mode, resets, renders initial state and calls the common engine API. Its panes are basic text previews and configuration is read-only; execution is pending engine implementation.
+Own `simulator/gui/`; coordinate shared launcher changes in `main.py`. The Tkinter starter already opens, loads assembly, selects a mode, resets, renders initial state and calls the common engine API. Its panes are basic text previews and configuration is read-only; execution is pending engine implementation.
 
 ## Work
 

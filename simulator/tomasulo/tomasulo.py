@@ -1,6 +1,6 @@
 """Member 1: Tomasulo clock, FIFO issue and execution (team issue 1)."""
-from engine import BaseEngine
-from models import SimulationMode, SimulationState
+from simulator.engine import BaseEngine
+from simulator.models import SimulationMode, SimulationState
 
 
 class TomasuloEngine(BaseEngine):

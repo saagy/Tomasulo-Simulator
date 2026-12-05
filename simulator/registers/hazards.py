@@ -1,5 +1,5 @@
 """Member 2: dependency readiness; Member 3 owns memory address conflicts."""
-from models import ReservationStation
+from simulator.models import ReservationStation
 
 
 def operands_ready(station: ReservationStation) -> bool:

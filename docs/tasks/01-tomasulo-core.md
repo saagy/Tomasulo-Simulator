@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `tomasulo.py` and `reservation_station.py`. Extend `BaseEngine` in `engine.py`; reuse `models.py` and `SimulationConfig`. The starter already constructs configured resources and provides reset/snapshot. `stepCycle()` intentionally remains unimplemented.
+Own `simulator/tomasulo/tomasulo.py` and `simulator/tomasulo/reservation_station.py`. Extend `BaseEngine` in `simulator/engine.py`; reuse `simulator/models.py` and `SimulationConfig`. The starter already constructs configured resources and provides reset/snapshot. `stepCycle()` intentionally remains unimplemented.
 
 ## Work
 

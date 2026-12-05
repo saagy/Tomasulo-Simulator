@@ -1,6 +1,6 @@
 """Member 5: regular in-order pipeline and integration tests (team issue 5)."""
-from engine import BaseEngine
-from models import SimulationMode, SimulationState
+from simulator.engine import BaseEngine
+from simulator.models import SimulationMode, SimulationState
 
 
 class PipelineEngine(BaseEngine):

@@ -1,5 +1,5 @@
 """Member 2: one CDB winner per cycle, wakeup, write-back and station release."""
-from models import CDBResult, SimulationState
+from simulator.models import CDBResult, SimulationState
 
 
 def arbitrate(requests: list[CDBResult], cycle: int) -> CDBResult | None:

@@ -1,5 +1,5 @@
 """Member 4: fetch, predicted-path queueing, branch resolution and flush."""
-from models import BranchState, SimulationState
+from simulator.models import BranchState, SimulationState
 
 
 def resolve_branch(state: SimulationState, branch: BranchState,

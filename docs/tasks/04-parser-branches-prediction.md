@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `parser.py`, `instruction_queue.py` and `branch_predictor.py`. The starter parser already handles basic opcode/arity checks, labels, immediates, comments and `offset(Rn)` syntax. Complete semantic validation and control flow; do not replace shared Instruction/Program models.
+Own `simulator/control/parser.py`, `simulator/control/instruction_queue.py` and `simulator/control/branch_predictor.py`. The starter parser already handles basic opcode/arity checks, labels, immediates, comments and `offset(Rn)` syntax. Complete semantic validation and control flow; do not replace shared Instruction/Program models.
 
 ## Work
 

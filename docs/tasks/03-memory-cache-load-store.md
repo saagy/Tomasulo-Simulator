@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `memory.py`, `cache.py` and `load_store.py`. Shared reset already supplies bytearray memory, invalid cache slots and configured buffers. Implement the helper interfaces from `docs/architecture.md`; add any jointly agreed service/timer interface needed by both engines.
+Own `simulator/memory/memory.py`, `simulator/memory/cache.py` and `simulator/memory/load_store.py`. Shared reset already supplies bytearray memory, invalid cache slots and configured buffers. Implement the helper interfaces from `docs/architecture.md`; add any jointly agreed service/timer interface needed by both engines.
 
 ## Work
 

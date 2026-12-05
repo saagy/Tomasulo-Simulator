@@ -2,10 +2,10 @@
 from dataclasses import fields
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
-from config import SimulationConfig
-from engine import create_engine
-from models import Program, SimulationMode
-from parser import ParseError, parse_file
+from simulator.config import SimulationConfig
+from simulator.engine import create_engine
+from simulator.models import Program, SimulationMode
+from simulator.control.parser import ParseError, parse_file
 
 
 class SimulatorApp:

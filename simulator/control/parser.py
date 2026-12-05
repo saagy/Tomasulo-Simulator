@@ -1,8 +1,8 @@
 """Starter parser with opcode/arity and label checks. Member 4 owns full validation."""
 import re
 from pathlib import Path
-from config import BRANCH_OPS, FP_OPS, INTEGER_OPS, LOAD_OPS, STORE_OPS, SUPPORTED_OPS
-from models import Instruction, Program
+from simulator.config import BRANCH_OPS, FP_OPS, INTEGER_OPS, LOAD_OPS, STORE_OPS, SUPPORTED_OPS
+from simulator.models import Instruction, Program
 
 
 class ParseError(ValueError):

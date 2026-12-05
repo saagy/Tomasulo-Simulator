@@ -1,8 +1,8 @@
 """Common lifecycle for both engines; owners implement their cycle transitions."""
 from abc import ABC, abstractmethod
 from copy import deepcopy
-from config import SimulationConfig
-from models import (CacheBlock, LoadBuffer, Program, Register, ReservationStation,
+from simulator.config import SimulationConfig
+from simulator.models import (CacheBlock, LoadBuffer, Program, Register, ReservationStation,
                     SimulationMode, SimulationState, StoreBuffer)
 
 
@@ -62,7 +62,7 @@ def create_engine(mode: SimulationMode | str, program: Program,
                   config: SimulationConfig | None = None) -> BaseEngine:
     selected = SimulationMode(mode)
     if selected == SimulationMode.TOMASULO:
-        from tomasulo import TomasuloEngine
+        from simulator.tomasulo.tomasulo import TomasuloEngine
         return TomasuloEngine(program, config)
-    from pipeline import PipelineEngine
+    from simulator.pipeline.pipeline import PipelineEngine
     return PipelineEngine(program, config)

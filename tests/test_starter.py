@@ -1,10 +1,10 @@
 """Contract checks for integration; full behavioral tests belong to the owners."""
 from pathlib import Path
 import unittest
-from config import SimulationConfig
-from engine import create_engine
-from models import Program
-from parser import ParseError, parse_program, parse_file
+from simulator.config import SimulationConfig
+from simulator.engine import create_engine
+from simulator.models import Program
+from simulator.control.parser import ParseError, parse_program, parse_file
 
 
 class StarterContractTests(unittest.TestCase):

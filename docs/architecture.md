@@ -8,7 +8,7 @@ Both modes implement `BaseEngine(program, config)`, `stepCycle() -> SimulationSt
 
 `reset()` restores cycle 0, PC 0, configured register/memory values, an empty cache, empty stations/buffers, predictor counters and timing history. `halted` means no more fetchable or in-flight instructions; an empty program is immediately halted. Cycles start at 1. Record a unique increasing `dynamic_id` for every issued instruction, including loop iterations; the static instruction index is not a dynamic ID. PC and label targets are zero-based instruction indices, not byte addresses.
 
-Model names are defined in `models.py`. Tags `A1..`, `M1..`, `I1..`, `B1..`, `L1..`, `S1..` identify resources; `None` in Qi/Qj/Qk means no producer (display as `0` or `-`). Tag reuse must wait for broadcast/release and must not strand old consumers. `remaining` counts execution cycles; `None` means not started and `0` means execution complete, still awaiting completion/write-result handling. Memory is a `bytearray`, not an array of doubles. Branch and pipeline records are shared so both modes can use the same GUI.
+Model names are defined in `simulator/models.py`. Tags `A1..`, `M1..`, `I1..`, `B1..`, `L1..`, `S1..` identify resources; `None` in Qi/Qj/Qk means no producer (display as `0` or `-`). Tag reuse must wait for broadcast/release and must not strand old consumers. `remaining` counts execution cycles; `None` means not started and `0` means execution complete, still awaiting completion/write-result handling. Memory is a `bytearray`, not an array of doubles. Branch and pipeline records are shared so both modes can use the same GUI.
 
 ## Proposed cycle ordering (Members 1, 2, 3, 4 agree together)
 

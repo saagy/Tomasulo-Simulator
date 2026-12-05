@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `pipeline.py` and integration tests in `tests/`. Both engines already implement initial state/reset/snapshot using BaseEngine. The pipeline state has IF/ID/EX/MEM/WB occupancy slots. Starter tests verify interfaces only, not simulator completeness.
+Own `simulator/pipeline/pipeline.py` and integration tests in `tests/`. Both engines already implement initial state/reset/snapshot using BaseEngine. The pipeline state has IF/ID/EX/MEM/WB occupancy slots. Starter tests verify interfaces only, not simulator completeness.
 
 ## Work
 

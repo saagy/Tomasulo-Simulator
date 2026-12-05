@@ -1,10 +1,10 @@
 """Run the starter GUI or inspect a program without opening a window."""
 import argparse
 from pathlib import Path
-from config import SimulationConfig
-from engine import create_engine
-from models import Program, SimulationMode
-from parser import ParseError, parse_file
+from simulator.config import SimulationConfig
+from simulator.engine import create_engine
+from simulator.models import Program, SimulationMode
+from simulator.control.parser import ParseError, parse_file
 
 
 def main() -> None:
@@ -24,7 +24,7 @@ def main() -> None:
             print(f"Cache: {len(state.cache)} invalid blocks; memory: {len(state.memory)} bytes")
             print("Starter only: cycle execution is assigned to the six team issues.")
         else:
-            from gui.app import launch
+            from simulator.gui.app import launch
             launch(program, SimulationMode(args.mode))
     except (OSError, ParseError, ValueError) as exc:
         cli.error(str(exc))

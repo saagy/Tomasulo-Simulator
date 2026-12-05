@@ -1,5 +1,5 @@
 """Member 2: operand capture, renaming and conditional register write-back."""
-from models import Number, SimulationState
+from simulator.models import Number, SimulationState
 
 
 def read_operand(state: SimulationState, name: str) -> tuple[Number | None, str | None]:

@@ -4,7 +4,7 @@ One primary owner: assign yourself before starting. Estimated effort from the te
 
 ## Ownership and starting point
 
-Own `registers.py`, `hazards.py` and `cdb.py`. Use the existing Register, ReservationStation, buffer and CDBResult records in `models.py`. Register initialization already lives in the shared engine lifecycle; extend it compatibly as needed.
+Own `simulator/registers/registers.py`, `simulator/registers/hazards.py` and `simulator/registers/cdb.py`. Use the existing Register, ReservationStation, buffer and CDBResult records in `simulator/models.py`. Register initialization already lives in the shared engine lifecycle; extend it compatibly as needed.
 
 ## Work
 

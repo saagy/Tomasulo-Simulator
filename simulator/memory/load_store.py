@@ -1,5 +1,5 @@
 """Member 3: effective addresses, memory ordering, buffers and access timers."""
-from models import SimulationState
+from simulator.models import SimulationState
 
 
 ACCESS_WIDTHS = {"LW": 4, "LD": 8, "L.S": 4, "L.D": 8,

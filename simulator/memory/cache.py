@@ -1,7 +1,7 @@
 """Member 3: fully associative data cache, initially invalid, with LRU replacement."""
 from dataclasses import dataclass
-from config import SimulationConfig
-from models import SimulationState
+from simulator.config import SimulationConfig
+from simulator.models import SimulationState
 
 
 @dataclass(frozen=True)
